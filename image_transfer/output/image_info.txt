@@ -1,0 +1,9 @@
+Width: 128
+Height: 128
+Channels: 3
+Channel order: RGB
+Format: Signed Q8.16
+Data width: 24 bits
+Storage: Little-endian, 3 bytes/value
+Total values: 49152
+Total bytes: 147456
